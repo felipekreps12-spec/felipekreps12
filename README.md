@@ -35,11 +35,7 @@ Sou estudante de desenvolvimento de software, apaixonado por tecnologia e progra
 
 ---
 
-<p align="center">
-  <img src="assets/matrix_felipe_github.svg" width="100%">
-</p>
 
----
 
 **"Todo grande desenvolvedor já foi um iniciante. O importante é nunca parar de aprender!"** 👨‍💻
 
