@@ -36,3 +36,9 @@ Sou estudante de desenvolvimento de software, apaixonado por tecnologia e progra
 ---
 
 **"Todo grande desenvolvedor já foi um iniciante. O importante é nunca parar de aprender!"** 👨‍💻
+
+---
+
+<p align="center">
+  <img src="assets/felipe_github_developer_animation.gif" width="100%">
+</p>
