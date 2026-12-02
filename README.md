@@ -39,6 +39,4 @@ Sou estudante de desenvolvimento de software, apaixonado por tecnologia e progra
 
 ---
 
-<p align="center">
-  <img src="assets/felipe_github_developer_animation.gif" width="100%">
-</p>
+
