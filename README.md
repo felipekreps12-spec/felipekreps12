@@ -47,8 +47,13 @@ Sou estudante de desenvolvimento de software, apaixonado por tecnologia e progra
 
 ---
 
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/felipekreps12-spec/felipekreps12-spec/output/snake.svg" alt="Snake animation" />
+  <img
+    src="https://raw.githubusercontent.com/felipekreps12-spec/felipekreps12/output/snake.svg"
+    alt="Neon Orange Snake Animation"
+    width="100%"
+  />
 </div>
 
 ---
