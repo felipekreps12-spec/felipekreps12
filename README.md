@@ -48,12 +48,37 @@ Sou estudante de desenvolvimento de software, apaixonado por tecnologia e progra
 ---
 
 
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/felipekreps12-spec/felipekreps12/output/snake.svg"
-    alt="Neon Orange Snake Animation"
-    width="100%"
-  />
-</div>
+name: Generate Neon Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Generate Neon Orange Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: felipekreps12-spec
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=%23ff6a00&color_dots=%232b1600,%237a2e00,%23c44a00,%23ff6a00,%23ff9d00
+
+      - name: Publish animation
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+
 
 ---
