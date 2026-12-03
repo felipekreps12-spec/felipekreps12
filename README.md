@@ -35,20 +35,6 @@ Sou estudante de desenvolvimento de software, apaixonado por tecnologia e progra
 
 ---
 
-## ✨ Particle Developer
-
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2500&pause=500&color=00FF66&center=true&vCenter=true&width=600&lines=Felipe+Kreps;Java+Full+Stack+Developer;Code+%7C+Learn+%7C+Build+%7C+Repeat](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=2500\&pause=500\&color=00FF66\&center=true\&vCenter=true\&width=600\&lines=Felipe+Kreps;Java+Full+Stack+Developer;Code+%7C+Learn+%7C+Build+%7C+Repeat)" /> \</p>
-
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:001a0a,50:00cc55,100:003311&height=180&section=header&text=FELIPE%20KREPS&fontSize=40&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=DEVELOPER%20IN%20PROGRESS&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:001a0a,50:00cc55,100:003311\&height=180\&section=header\&text=FELIPE%20KREPS\&fontSize=40\&fontColor=ffffff\&animation=twinkling\&fontAlignY=38\&desc=DEVELOPER%20IN%20PROGRESS\&descAlignY=60\&descSize=16)" width="100%" /> \</p>
-
-\<p align="center">
-&#x20; 🟢 JAVA \&nbsp; • \&nbsp; 🟢 PYTHON \&nbsp; • \&nbsp; 🟢 HTML \&nbsp; • \&nbsp; 🟢 CSS
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=felipekreps12-spec&show_icons=true&theme=chartreuse-dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=felipekreps12-spec\&show_icons=true\&theme=chartreuse-dark\&hide_border=true)" />
-\</p>
-
 
 **"Todo grande desenvolvedor já foi um iniciante. O importante é nunca parar de aprender!"** 👨‍💻
 
